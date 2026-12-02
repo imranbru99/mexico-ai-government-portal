@@ -1,0 +1,634 @@
+{
+  "name": "Mexico",
+  "slug": "mexico",
+  "iso2": "MX",
+  "accent": "#006847",
+  "capital": "Mexico City",
+  "officialName": "United Mexican States",
+  "tagline": "Mexico City secretariats for IMSS, the SEP, and the SAT",
+  "population": "≈130 million",
+  "departmentsOnline": 9,
+  "languages": [
+    "Spanish"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "IMSS and IMSS-Bienestar steps written beside the Secretariat of Health",
+    "SAT filings pointed at the Secretariat of Finance and Public Credit",
+    "State and municipality routing for Mexico City, Guadalajara, and Monterrey"
+  ],
+  "priorityServices": [
+    "health",
+    "public-education",
+    "finance",
+    "interior",
+    "welfare",
+    "security"
+  ],
+  "nationalFocus": "Sending IMSS, SEP, and SAT files to the Mexican secretariat or institute that actually holds them.",
+  "geo": {
+    "levels": [
+      "State",
+      "Municipality",
+      "Locality"
+    ],
+    "regions": [
+      {
+        "name": "Mexico City",
+        "districts": [
+          {
+            "name": "Cuauhtémoc",
+            "areas": [
+              "Centro",
+              "Roma Norte",
+              "Doctores"
+            ]
+          },
+          {
+            "name": "Iztapalapa",
+            "areas": [
+              "Santa Cruz Meyehualco",
+              "San Lorenzo",
+              "Cabeza de Juárez"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Jalisco",
+        "districts": [
+          {
+            "name": "Guadalajara",
+            "areas": [
+              "Centro",
+              "Americana",
+              "Oblatos"
+            ]
+          },
+          {
+            "name": "Zapopan",
+            "areas": [
+              "Zapopan Centro",
+              "Ciudad Granja",
+              "Tesistán"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nuevo León",
+        "districts": [
+          {
+            "name": "Monterrey",
+            "areas": [
+              "Centro",
+              "San Pedro edge",
+              "Mitras"
+            ]
+          },
+          {
+            "name": "San Pedro Garza García",
+            "areas": [
+              "Valle",
+              "Del Valle",
+              "San Pedro Centro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Puebla",
+        "districts": [
+          {
+            "name": "Puebla",
+            "areas": [
+              "Centro Histórico",
+              "La Paz",
+              "Angelópolis"
+            ]
+          },
+          {
+            "name": "Tehuacán",
+            "areas": [
+              "Tehuacán",
+              "San Lorenzo",
+              "El Riego"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Veracruz",
+        "districts": [
+          {
+            "name": "Veracruz",
+            "areas": [
+              "Centro",
+              "Boca del Río",
+              "Zaragoza"
+            ]
+          },
+          {
+            "name": "Xalapa",
+            "areas": [
+              "Centro",
+              "Ánimas",
+              "Coatepec road"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Yucatán",
+        "districts": [
+          {
+            "name": "Mérida",
+            "areas": [
+              "Centro",
+              "García Ginerés",
+              "Itzimná"
+            ]
+          },
+          {
+            "name": "Valladolid",
+            "areas": [
+              "Valladolid",
+              "Tizimín road",
+              "Calzada"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Oaxaca",
+        "districts": [
+          {
+            "name": "Oaxaca de Juárez",
+            "areas": [
+              "Centro",
+              "Reforma",
+              "Xochimilco"
+            ]
+          },
+          {
+            "name": "Juchitán",
+            "areas": [
+              "Juchitán",
+              "La Ventosa",
+              "Unión Hidalgo"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The elected president is head of state and head of government and appoints the secretaries of state.",
+  "executive": "President Claudia Sheinbaum has led the federal government since 1 October 2024. The cabinet list current on 2 December 2026 includes Rosa Icela Rodríguez at the Interior, Edgar Amador Zamora at Finance, Mario Delgado at Public Education, Omar García Harfuch at Security, Marcelo Ebrard at Economy, Alicia Bárcena at Environment, and Leticia Ramírez at Welfare. A Secretariat of Women was added in September 2026 under Laura Itzel Castillo.",
+  "repoDescription": "Mexico citizen desk for President Claudia Sheinbaum's secretariats, IMSS, the Secretariat of Public Education, and the SAT.",
+  "sources": [
+    "https://www.gob.mx/",
+    "https://en.wikipedia.org/wiki/Cabinet_of_Mexico"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Secretariat of Health",
+      "icon": "Stethoscope",
+      "description": "The Secretariat of Health sets federal health policy. IMSS, ISSSTE, and IMSS-Bienestar deliver most of the care.",
+      "services": [
+        {
+          "name": "IMSS affiliation",
+          "description": "A formal worker checks affiliation to the Mexican Social Security Institute Residents of Mexico file this with Secretariat of Health."
+        },
+        {
+          "name": "IMSS-Bienestar enrollment",
+          "description": "A person without social security asks how to enroll in IMSS-Bienestar Residents of Mexico file this with Secretariat of Health."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "A health unit updates the national vaccination card Residents of Mexico file this with Secretariat of Health."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts IMSS affiliation when the applicant lives outside the main city",
+        "A IMSS-Bienestar enrollment file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Vaccination card after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the IMSS affiliation packet, matching the civil identity record.",
+        "Scan IMSS-Bienestar enrollment supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "IMSS affiliation",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A formal worker checks affiliation to the Mexican Social Security Institute Residents of Mexico file this with Secretariat of Health."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the IMSS affiliation form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge IMSS affiliation at Secretariat of Health and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "public-education",
+      "name": "Secretariat of Public Education",
+      "icon": "GraduationCap",
+      "description": "The Secretariat of Public Education runs basic education policy and the national examinations framework.",
+      "services": [
+        {
+          "name": "Public school place",
+          "description": "Parents seek a place in a public basic-education school Residents of Mexico file this with Secretariat of Public Education."
+        },
+        {
+          "name": "Certificate of studies",
+          "description": "A pupil requests a certificate of studies Residents of Mexico file this with Secretariat of Public Education."
+        },
+        {
+          "name": "University admission pointer",
+          "description": "A student is pointed to the university that runs the admission exam Residents of Mexico file this with Secretariat of Public Education."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Public school place when the applicant lives outside the main city",
+        "A Certificate of studies file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on University admission pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Public school place packet, matching the civil identity record.",
+        "Scan Certificate of studies supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Public school place",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "Parents seek a place in a public basic-education school Residents of Mexico file this with Secretariat of Public Education."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Public school place form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Public school place at Secretariat of Public Education and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Secretariat of Finance and Public Credit",
+      "icon": "Banknote",
+      "description": "Finance and Public Credit oversees the SAT, which collects income tax and VAT Residents of Mexico use Secretariat of Finance and Public Credit for this work.",
+      "services": [
+        {
+          "name": "RFC registration",
+          "description": "A person or business obtains a Registro Federal de Contribuyentes Residents of Mexico file this with Secretariat of Finance and Public Credit."
+        },
+        {
+          "name": "Annual tax declaration",
+          "description": "A taxpayer files the annual declaration with the SAT Residents of Mexico file this with Secretariat of Finance and Public Credit."
+        },
+        {
+          "name": "CFDI invoice query",
+          "description": "A business asks about a digital tax invoice Residents of Mexico file this with Secretariat of Finance and Public Credit."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts RFC registration when the applicant lives outside the main city",
+        "A Annual tax declaration file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on CFDI invoice query after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the RFC registration packet, matching the civil identity record.",
+        "Scan Annual tax declaration supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "RFC registration",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person or business obtains a Registro Federal de Contribuyentes Residents of Mexico file this with Secretariat of Finance and Public Credit."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the RFC registration form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge RFC registration at Secretariat of Finance and Public Credit and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Secretariat of the Interior",
+      "icon": "Shield",
+      "description": "The Interior secretariat covers population identity through RENAPO and the national registry.",
+      "services": [
+        {
+          "name": "CURP",
+          "description": "A person obtains or corrects the Clave Única de Registro de Población Residents of Mexico file this with Secretariat of the Interior."
+        },
+        {
+          "name": "Birth certificate",
+          "description": "A person requests a certified birth certificate Residents of Mexico file this with Secretariat of the Interior."
+        },
+        {
+          "name": "INE credential pointer",
+          "description": "A citizen is pointed to the electoral institute for the voter credential Residents of Mexico file this with Secretariat of the Interior."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts CURP when the applicant lives outside the main city",
+        "A Birth certificate file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on INE credential pointer after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the CURP packet, matching the civil identity record.",
+        "Scan Birth certificate supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "CURP",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person obtains or corrects the Clave Única de Registro de Población Residents of Mexico file this with Secretariat of the Interior."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the CURP form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge CURP at Secretariat of the Interior and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "welfare",
+      "name": "Secretariat of Welfare",
+      "icon": "HandHeart",
+      "description": "The Secretariat of Welfare pays the pension for older adults and other direct-support programs.",
+      "services": [
+        {
+          "name": "Pension for older adults",
+          "description": "An older person enrolls in the pension for older adults Residents of Mexico file this with Secretariat of Welfare."
+        },
+        {
+          "name": "Support-program status",
+          "description": "A household asks which welfare program they are on Residents of Mexico file this with Secretariat of Welfare."
+        },
+        {
+          "name": "Bank-card replacement",
+          "description": "A beneficiary asks how a program bank card is replaced Residents of Mexico file this with Secretariat of Welfare."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Pension for older adults when the applicant lives outside the main city",
+        "A Support-program status file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Bank-card replacement after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Pension for older adults packet, matching the civil identity record.",
+        "Scan Support-program status supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Pension for older adults",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An older person enrolls in the pension for older adults Residents of Mexico file this with Secretariat of Welfare."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Pension for older adults form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Pension for older adults at Secretariat of Welfare and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "security",
+      "name": "Secretariat of Security and Citizen Protection",
+      "icon": "Shield",
+      "description": "Security and Citizen Protection coordinates federal public security. Many police files stay with state prosecutors.",
+      "services": [
+        {
+          "name": "Federal complaint desk",
+          "description": "A person asks which federal desk takes a complaint Residents of Mexico file this with Secretariat of Security and Citizen Protection."
+        },
+        {
+          "name": "Missing person report",
+          "description": "A family asks how to file a missing-person report Residents of Mexico file this with Secretariat of Security and Citizen Protection."
+        },
+        {
+          "name": "Security incidence number",
+          "description": "A caller asks for the report number from a federal response Residents of Mexico file this with Secretariat of Security and Citizen Protection."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Federal complaint desk when the applicant lives outside the main city",
+        "A Missing person report file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Security incidence number after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Federal complaint desk packet, matching the civil identity record.",
+        "Scan Missing person report supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Federal complaint desk",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A person asks which federal desk takes a complaint Residents of Mexico file this with Secretariat of Security and Citizen Protection."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Federal complaint desk form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Federal complaint desk at Secretariat of Security and Citizen Protection and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Secretariat of Agriculture and Rural Development",
+      "icon": "Wheat",
+      "description": "Agriculture and Rural Development runs programs for small producers Residents of Mexico use Secretariat of Agriculture and Rural Development for this work.",
+      "services": [
+        {
+          "name": "Producer registry",
+          "description": "A farmer updates the producer registry Residents of Mexico file this with Secretariat of Agriculture and Rural Development."
+        },
+        {
+          "name": "Fertilizer program list",
+          "description": "A producer checks a fertilizer-program list Residents of Mexico file this with Secretariat of Agriculture and Rural Development."
+        },
+        {
+          "name": "Phytosanitary certificate",
+          "description": "An exporter requests a phytosanitary certificate Residents of Mexico file this with Secretariat of Agriculture and Rural Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Producer registry when the applicant lives outside the main city",
+        "A Fertilizer program list file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Phytosanitary certificate after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Producer registry packet, matching the civil identity record.",
+        "Scan Fertilizer program list supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Producer registry",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A farmer updates the producer registry Residents of Mexico file this with Secretariat of Agriculture and Rural Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Producer registry form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Producer registry at Secretariat of Agriculture and Rural Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agrarian-land",
+      "name": "Secretariat of Agrarian, Land, and Urban Development",
+      "icon": "Home",
+      "description": "This secretariat handles agrarian nuclei, land regularization, and housing policy.",
+      "services": [
+        {
+          "name": "Ejido certificate query",
+          "description": "An ejidatario asks about a parcel certificate Residents of Mexico file this with Secretariat of Agrarian, Land, and Urban Development."
+        },
+        {
+          "name": "Land regularization",
+          "description": "A possessor asks about regularizing a lot Residents of Mexico file this with Secretariat of Agrarian, Land, and Urban Development."
+        },
+        {
+          "name": "Housing support",
+          "description": "A household asks which housing support is open Residents of Mexico file this with Secretariat of Agrarian, Land, and Urban Development."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Ejido certificate query when the applicant lives outside the main city",
+        "A Land regularization file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Housing support after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Ejido certificate query packet, matching the civil identity record.",
+        "Scan Land regularization supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Ejido certificate query",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "An ejidatario asks about a parcel certificate Residents of Mexico file this with Secretariat of Agrarian, Land, and Urban Development."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Ejido certificate query form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Ejido certificate query at Secretariat of Agrarian, Land, and Urban Development and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "women",
+      "name": "Secretariat of Women",
+      "icon": "Users",
+      "description": "The Secretariat of Women was added to the federal cabinet in September 2026 Residents of Mexico use Secretariat of Women for this work.",
+      "services": [
+        {
+          "name": "Violence support referral",
+          "description": "A woman asks which support desk the secretariat points to Residents of Mexico file this with Secretariat of Women."
+        },
+        {
+          "name": "Care-system query",
+          "description": "A caregiver asks about a public care program Residents of Mexico file this with Secretariat of Women."
+        },
+        {
+          "name": "Complaint routing",
+          "description": "A person asks which authority takes a discrimination complaint Residents of Mexico file this with Secretariat of Women."
+        }
+      ],
+      "commonIssues": [
+        "In Mexico, which counter accepts Violence support referral when the applicant lives outside the main city",
+        "A Care-system query file was sent back because a stamp, photo, or supporting page was missing",
+        "How to correct a legal-name spelling on Complaint routing after the receipt was already issued"
+      ],
+      "documentTips": [
+        "Use the same legal name on every page of the Violence support referral packet, matching the civil identity record.",
+        "Scan Care-system query supporting papers in color so seals, dates, and all four corners stay readable."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Violence support referral",
+          "steps": [
+            {
+              "title": "Confirm the desk and the rule",
+              "body": "A woman asks which support desk the secretariat points to Residents of Mexico file this with Secretariat of Women."
+            },
+            {
+              "title": "Match identity papers",
+              "body": "The name, date of birth, and address on the Violence support referral form must match the identity document Mexico already holds."
+            },
+            {
+              "title": "Submit and keep the reference",
+              "body": "Lodge Violence support referral at Secretariat of Women and store the receipt number so the request can be chased without starting again."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
